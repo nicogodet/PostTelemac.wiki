@@ -44,24 +44,28 @@ Install QGis with "OSGeo4W Network installer" available <a href="http://www.qgis
 Install QGis this way :
 
 1. Launch **setup.exe**  
-2. Select "Advanced Install"  Click Next Button   
-3. Select " Just me ", � Create an icon on desktop � and � Add icon to start menu � - Click Next Button    
+2. Select **Advanced Install** - Click **Next** button   
+3. Select **Just me**, **Create an icon on desktop** and **Add icon to start menu** - Click **Next** Button    
 4. Select the internet connection you want � Click Next Button    
-5. In the � Select Packages � page, select
+5. In the **Select Packages **page, select
     * In the deskptop tree item    
         * Qgis : qgis desktop
     * In the Libs tree item
         * Matplotlib
         * python-shapely
+        * python-numpy
+        * python-scipy
         * networkx
+        * openGL
+        * ffmpeg
 
 
 
 
 
-Click Next Button and wait for installation.
+Click **Next** button and wait for installation.
 
-In QGis, go to the Plugins Menu\Manage and install Plugins. Then select �PostTelemac� and click �Install Plugin�
+In QGis, go to the Plugins Menu\Manage and install Plugins. Then select **PostTelemac** and click **Install Plugin**
 
 
 ***
