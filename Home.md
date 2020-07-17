@@ -39,13 +39,13 @@ The plugin contains three main parts :
 <h1><a name="T2"></a>Installation</h1>
 
 For Windows :
-Install QGis with � OSGeo4W Network installer� available <a href="http://www.qgis.org/en/site/forusers/download.html" target="_blank">here</a> 
+Install QGis with "OSGeo4W Network installer" available <a href="http://www.qgis.org/en/site/forusers/download.html" target="_blank">here</a> 
 
 Install QGis this way :
 
-1. Launch � setup.exe �    
-2. Select � Advanced Install � � Click Next Button   
-3. Select � Just me �, � Create an icon on desktop � and � Add icon to start menu � - Click Next Button    
+1. Launch **setup.exe**  
+2. Select "Advanced Install"  Click Next Button   
+3. Select " Just me ", � Create an icon on desktop � and � Add icon to start menu � - Click Next Button    
 4. Select the internet connection you want � Click Next Button    
 5. In the � Select Packages � page, select
     * In the deskptop tree item    
