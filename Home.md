@@ -2,7 +2,7 @@
     
 
 
-<img src="https://github.com/ArteliaTelemac/QGIS/raw/master/help_github/images/PostTelemac_title.png" alt="PostTelemac_title" width="700">
+<img src="https://github.com/Artelia/PostTelemac/raw/master/help_github/images/PostTelemac_title.png" alt="PostTelemac_title" width="700">
 <img src="https://github.com/ArteliaTelemac/QGIS/raw/master/help_github/images/ARTELIA.jpg" alt="PostTelemac_title" width="150">
 
 Summary:  
